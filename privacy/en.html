@@ -7,7 +7,7 @@ h1{font-size:28px}h2{font-size:20px;margin-top:32px}a{color:#3F51B5}
 nav{font-size:14px;text-align:right}code{background:#eef;padding:1px 4px;border-radius:4px}</style></head>
 <body><nav><a href="../privacy/">한국어</a></nav>
 <h1>Privacy Policy</h1>
-<p>Effective date: December 24, 2026</p>
+<p>Effective date: December 26, 2026</p>
 <p>SeekLock ("the app") is a parental app that covers video controls in apps such as YouTube and Netflix so that children cannot skip or seek through videos, and, if the parent chooses, blocks YouTube Shorts screens. This policy explains what information the app handles.</p>
 <h2>1. Information we collect</h2>
 <p>The app <strong>does not collect any personal information.</strong> The screen information and settings it handles are never sent to the developer or shared with third parties, and the developer runs no servers. The app contains no advertising, analytics or crash-reporting SDKs.</p>
@@ -19,12 +19,13 @@ nav{font-size:14px;text-align:right}code{background:#eef;padding:1px 4px;border-
 <p>What the accessibility service is used for:</p>
 <ul>
 <li>Checking the package name of the app currently on screen, so the app only works in apps you selected.</li>
-<li>Reading the UI structure (element type, position, resource ID) of the selected apps to find the seek bar and the video area, and covering them with a transparent layer.</li>
-<li>If a parent turns on the short-form video lock, checking the UI structure of YouTube, and whether the selected tab is Shorts, then covering Shorts screens with an opaque cover and pausing their sound. Going back or to the home screen happens only when someone taps "Go back" on the cover.</li>
+<li>Reading the UI structure (element type, position, resource ID) of the selected apps to find the progress bar and the video area, and covering them with a transparent layer.</li>
+<li>If a parent turns on the Shorts lock, checking the UI structure of YouTube, and whether the selected tab is Shorts, then covering Shorts screens with an opaque cover and pausing their sound. When the Shorts tab is newly selected, the cover appears immediately and is removed shortly afterwards if the screen is not confirmed to be Shorts. Going back or to the home screen happens only when someone taps "Go back" on the cover.</li>
 <li>When you tap the covered video area once, passing that tap back to the video app as an accessibility gesture, so showing and hiding the controls works as usual.</li>
+<li>When you swipe up or down on a YouTube video, passing that swipe back to the app as an accessibility gesture, so shrinking the video and switching fullscreen work as usual.</li>
 <li>If a parent has set a PIN and turned on uninstall protection, checking only whether a Settings, package installer or Play Store screen shows this app's name together with buttons such as uninstall, force stop or deactivate, and if it is this app's uninstall, accessibility-off or device-admin-deactivation screen, covering it with the parent PIN screen. Pressing "Back" on the PIN screen goes to the home screen.</li>
 </ul>
-<p>Screen information is used only at that moment to calculate positions. The app does not store or record any text or content from the screen. For report emails, the short-form video lock keeps the structure of the last screen (no text) in memory only, while the service is running. The app never sends screen information off the device on its own.</p>
+<p>Screen information is used only at that moment to calculate positions. The app does not store or record any text or content from the screen. For report emails, the Shorts lock keeps the structure of the last screen (no text) in memory only, while the service is running. The app never sends screen information off the device on its own.</p>
 <h2>2-1. Device admin permission</h2>
 <p>A parent can optionally turn on this app as a device admin. While it is on, Android requires device admin to be turned off before the app can be uninstalled. The app uses no device admin policies: it never locks the device, erases data or changes password rules. The parent can turn it off at any time from the app's settings screen (PIN required).</p>
 <h2>3. Information stored only on your device</h2>
@@ -32,7 +33,7 @@ nav{font-size:14px;text-align:right}code{background:#eef;padding:1px 4px;border-
 <ul>
 <li>The list of apps to protect (package names)</li>
 <li>Settings such as covered area positions and auto-lock time</li>
-<li>Short-form video lock setting and the Shorts detection failure count</li>
+<li>Shorts lock setting and the Shorts detection failure count</li>
 <li>PIN: stored only as a salted PBKDF2 (SHA-256) hash, never as the original</li>
 </ul>
 <p>All of this is deleted when the app is uninstalled.</p>
